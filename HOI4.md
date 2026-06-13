@@ -16,3 +16,8 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | Graveyard of Empires        | 2025-03-04 | country pack 5      | ok |
 |-----------------------------|------------|---------------------|----|
 | Peace For Our Time          | 2026-04-22 | focus pack 1        |    |
+|-----------------------------|------------|---------------------|----|
+| Thunder At Our Gates        | 2026-06-11 | theater pack 1      |    |
+|-----------------------------|------------|---------------------|----|
+
+
