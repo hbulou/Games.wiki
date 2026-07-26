@@ -7,10 +7,10 @@ Créé le dimanche 26 juillet 2026 from [Crusadr King Wiki](https://ck3.paradoxw
 | [Royal Court](https://ck3.paradoxwikis.com/Royal_Court_(DLC))               | 2021-02-08 | expansion pack 1    | ok |
 | [Tours and Tournaments](https://ck3.paradoxwikis.com/Tours_and_Tournaments) | 2023-05-11 | expansion pack 2    | ok |
 | [Roads to Power](https://ck3.paradoxwikis.com/Roads_to_Power)               | 2024-09-24 | expansion pack 3    | ok |
-| [All Under Heaven](https://ck3.paradoxwikis.com/All_Under_Heaven)           | 2025-10-28 | expansion pack 4    |    |
+| [All Under Heaven](https://ck3.paradoxwikis.com/All_Under_Heaven)           | 2025-10-28 | expansion pack 4    | ok |
 |-----------------------------------------------------------------------------|------------|---------------------|----|
 | [Legends of the Dead](https://ck3.paradoxwikis.com/Legends_of_the_Dead)     | 2024-03-04 | core pack 1         | ok |
-| [Khans of the Steppe](https://ck3.paradoxwikis.com/Khans_of_the_Steppe)     | 2025-04-28 | core pack 2         |    |
+| [Khans of the Steppe](https://ck3.paradoxwikis.com/Khans_of_the_Steppe)     | 2025-04-28 | core pack 2         | ok |
 |-----------------------------------------------------------------------------|------------|---------------------|----|
 | [Northern Lords](https://ck3.paradoxwikis.com/Northern_Lords)               | 2021-03-16 | flavor pack 1       | ok |
 | [Fate of Iberia](https://ck3.paradoxwikis.com/Fate_of_Iberia)               | 2022-05-31 | flavor pack 2       | ok |
