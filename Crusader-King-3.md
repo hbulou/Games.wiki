@@ -11,6 +11,7 @@ Créé le dimanche 26 juillet 2026 from [Crusadr King Wiki](https://ck3.paradoxw
 |-----------------------------------------------------------------------------|------------|---------------------|----|
 | [Legends of the Dead](https://ck3.paradoxwikis.com/Legends_of_the_Dead)     | 2024-03-04 | core pack 1         | ok |
 | [Khans of the Steppe](https://ck3.paradoxwikis.com/Khans_of_the_Steppe)     | 2025-04-28 | core pack 2         | ok |
+| [By God Alone](https://ck3.paradoxwikis.com/By_God_Alone)                   | 2026-09-30 | core pack 3         |    |
 |-----------------------------------------------------------------------------|------------|---------------------|----|
 | [Northern Lords](https://ck3.paradoxwikis.com/Northern_Lords)               | 2021-03-16 | flavor pack 1       | ok |
 | [Fate of Iberia](https://ck3.paradoxwikis.com/Fate_of_Iberia)               | 2022-05-31 | flavor pack 2       | ok |
