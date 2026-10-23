@@ -1,3 +1,7 @@
+https://fr.wikipedia.org/wiki/RimWorld
+
+
+| Nom | Date | descript. |
 | --- | --- | --- |
 | Rimworld |2018-10-17 ||
 | Royalty  |2022-02-24 |quête procédurale et un principe de royauté|
