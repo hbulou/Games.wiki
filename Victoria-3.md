@@ -24,3 +24,4 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | Charter of Commerce   | 2025-06-17 | Mechanics pack 1    | ok |
 | National Awakening    | 2025-09-23 | Immersion pack 3    | ok |
 | Iberian Twilight      | 2025-12-11 | Immersion pack 4    | ok |
+| State and Revolution  | 2026-11-05 | Immersion pack 5    | ok |
