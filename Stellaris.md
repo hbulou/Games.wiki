@@ -14,7 +14,7 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | [Shadows of the Shroud](https://github.com/hbulou/Games/wiki/Stellaris-:-Shadows-of-the-Shroud) | Pouvoirs Psioniques  | 2025-09-22 | expansion pack 10    |  |
 | [Nomads](https://github.com/hbulou/Games/wiki/Stellaris-:-Nomads) | Civ. Nomades| 2026-06-15 | expansion pack 11    |  |
 | [Willpower](https://github.com/hbulou/Games/wiki/Stellaris-:-WillPower) | Idéologie et Influence Culturelle | 2026-11-23 | expansion pack 12    |  |
-|---------------------------------|-|------------|----------------------|--|
+|  **Narrative Packs** |||||
 | Distant Stars                  | exploration spatiale, aux anomalies, aux créatures mystérieuses et aux secrets de la galaxie. | 2018-05-22 | narrative pack 1     | ok |
 | Ancient Relics                  |  | 2019-06-04 | narrative pack 2     | ok |
 | First Contact                   |  | 2023-03-14 | narrative pack 3     | ok |
