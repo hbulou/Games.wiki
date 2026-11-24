@@ -1,4 +1,5 @@
 <div><div></div><div><div><p><span><span><strong>Apocalypse</strong></span></span><span> est une extension majeure de </span><span><span><strong>Stellaris</strong></span></span><span>, principalement axée sur la guerre spatiale, les superarmes, la destruction de planètes et les menaces militaires à l'échelle galactique.</span></p><p><span>Elle est particulièrement intéressante si tu aimes jouer des empires militaristes, expansionnistes ou impérialistes.</span></p><h2><span><strong>Les principaux ajouts</strong></span></h2><h3><span><strong>1. Les Colosses : destructeurs de planètes</strong></span></h3><p><span>Le Colosse est l'équivalent de l'Étoile de la Mort dans Star Wars. Il se débloque grâce à un atout d'ascension spécifique.</span></p><p><span>Selon ton éthique et les DLC possédés, tu peux utiliser différentes superarmes :
+
 | Arme | Effet |
 |---|---|
 | Briseur de mondes | Détruit complètement une planète. |
@@ -11,6 +12,7 @@
 
 
 </span></p>
+
 
 
 
