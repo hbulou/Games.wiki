@@ -16,7 +16,7 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | [Willpower](https://github.com/hbulou/Games/wiki/Stellaris-:-WillPower) | Idéologie et Influence Culturelle | 2026-11-23 | expansion pack 12    |  |
 |  **Narrative Packs** |||||
 | [Distant Stars](https://github.com/hbulou/Games/wiki/Stellaris-:-Distant-Stars)                  | exploration spatiale, aux anomalies, aux créatures mystérieuses et aux secrets de la galaxie. | 2018-05-22 | narrative pack 1     | ok |
-| Ancient Relics                  |  | 2019-06-04 | narrative pack 2     | ok |
+| Ancient Relics                  | archéologie spatiale, aux civilisations disparues, aux artefacts anciens et aux technologies oubliées.  | 2019-06-04 | narrative pack 2     | ok |
 | First Contact                   |  | 2023-03-14 | narrative pack 3     | ok |
 | Astral Planes                   |  | 2023-11-16 | narrative pack 4     |  |
 | Grand Archive                   |  | 2024-10-29 | narrative pack 5     |  |
