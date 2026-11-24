@@ -18,8 +18,8 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | [Distant Stars](https://github.com/hbulou/Games/wiki/Stellaris-:-Distant-Stars)                  | exploration spatiale, aux anomalies, aux créatures mystérieuses et aux secrets de la galaxie. | 2018-05-22 | narrative pack 1     | ok |
 | [Ancient Relics](https://github.com/hbulou/Games/wiki/Stellaris-:-Ancient-Relics)                  | archéologie spatiale, aux civilisations disparues, aux artefacts anciens et aux technologies oubliées.  | 2019-06-04 | narrative pack 2     | ok |
 | [First Contact](https://github.com/hbulou/Games/wiki/Stellaris-:-First-Contact)                   | civilisations pré-FTL (n'ayant pas encore découvert le voyage supraluminique), aux premiers contacts extraterrestres et aux technologies de camouflage.  | 2023-03-14 | narrative pack 3     | ok |
-| [Astral Planes](https://github.com/hbulou/Games/wiki/Stellaris-:-Astral-Planes)    | exploration des dimensions parallèles, aux univers alternatifs et aux phénomènes défiant les lois de la physique. | 2023-11-16 | narrative pack 4     |  |
-| [Grand Archive](https://github.com/hbulou/Games/wiki/Stellaris-:-Grand-Archive)                   | spécimens rares, à la faune spatiale et à la conservation du patrimoine galactique. | 2024-10-29 | narrative pack 5     |  |
+| [Astral Planes](https://github.com/hbulou/Games/wiki/Stellaris-:-Astral-Planes)    | exploration des dimensions parallèles, aux univers alternatifs et aux phénomènes défiant les lois de la physique. | 2023-11-16 | narrative pack 4     | ok |
+| [Grand Archive](https://github.com/hbulou/Games/wiki/Stellaris-:-Grand-Archive)                   | spécimens rares, à la faune spatiale et à la conservation du patrimoine galactique. | 2024-10-29 | narrative pack 5     | ok |
 |---------------------------------|-|------------|----------------------|--|
 | Plantoids                        | | 2016-08-04 | species pack 1       | ok |
 | Lithoids                         | | 2019-10-04 | species pack 2       | ok |
