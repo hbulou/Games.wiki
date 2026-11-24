@@ -4,7 +4,7 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 
 | Stellaris                        | 2016-05-09 |                      | ok |
 |----------------------------------|------------|----------------------|----|
-| Apocalypse                       | 2018-02-22 | expansion pack  2    | ok |
+| [Apocalypse](https://github.com/hbulou/Games/wiki/Stellaris-:-Apocalypse)                       | 2018-02-22 | expansion pack  2    | ok |
 | MegaCorp                         | 2018-12-06 | expansion pack  3    | ok |
 | Federations                      | 2020-03-17 | expansion pack  4    | ok |
 | Nemesis                          | 2021-04-15 | expansion pack  5    | ok |
