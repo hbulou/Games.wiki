@@ -13,6 +13,7 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | BioGenesis                       | 2025-05-05 | expansion pack  9    |  |
 | Shadows of the Shroud            | 2025-09-22 | expansion pack 10    |  |
 | Nomads                           | 2026-06-15 | expansion pack 11    |  |
+| Willpower                        | 2026-11-23 | expansion pack 12    |  |
 |----------------------------------|------------|----------------------|--|
 | Distant Stars                    | 2018-05-22 | narrative pack 1     | ok |
 | Ancient Relics                   | 2019-06-04 | narrative pack 2     | ok |
