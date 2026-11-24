@@ -10,8 +10,8 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | [Nemesis](https://github.com/hbulou/Games/wiki/Stellaris-:-Nemesis)         | Espionnage  | 2021-04-15 | expansion pack  5    | ok |
 | [Overlord](https://github.com/hbulou/Games/wiki/Stellaris-:-OverLord)       | Vassalisation | 2022-05-12 | expansion pack  6    | ok |
 | [The Machine Age](https://github.com/hbulou/Games/wiki/Stellaris-:-The-Machine-Age)  | Cybernétique | 2024-05-07 | expansion pack  8    | ok  |
-| [BioGenesis](https://github.com/hbulou/Games/wiki/Stellaris-:-BioGenesis) | Manip. Génétique| 2025-05-05 | expansion pack  9    |  |
-| [Shadows of the Shroud](https://github.com/hbulou/Games/wiki/Stellaris-:-Shadows-of-the-Shroud) | Pouvoirs Psioniques  | 2025-09-22 | expansion pack 10    |  |
+| [BioGenesis](https://github.com/hbulou/Games/wiki/Stellaris-:-BioGenesis) | Manip. Génétique| 2025-05-05 | expansion pack  9    | ok  |
+| [Shadows of the Shroud](https://github.com/hbulou/Games/wiki/Stellaris-:-Shadows-of-the-Shroud) | Pouvoirs Psioniques  | 2025-09-22 | expansion pack 10    | ok |
 | [Nomads](https://github.com/hbulou/Games/wiki/Stellaris-:-Nomads) | Civ. Nomades| 2026-06-15 | expansion pack 11    |  |
 | [Willpower](https://github.com/hbulou/Games/wiki/Stellaris-:-WillPower) | Idéologie et Influence Culturelle | 2026-11-23 | expansion pack 12    |  |
 |  **Narrative Packs** |||||
@@ -26,7 +26,7 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | Necroids                         | | 2020-10-29 | species pack 3       | ok |
 | Aquatics                        |  | 2021-11-22 | species pack 4       | ok |
 | Toxoids                         |  | 2022-09-20 | species pack 5       | ok |
-| Infernals                       |  | 2025-11-25 | species pack 6       |  |
+| Infernals                       |  | 2025-11-25 | species pack 6       |  ok |
 |---------------------------------|-|------------|----------------------|--|
 | [Leviathans](https://github.com/hbulou/Games/wiki/Stellaris-:-Leviathans)                      | ajout de nouveaux défis militaires à surmonter. | 2016-10-20 | mechanical pack 1    | ok |
 | [Galactic Paragons](https://github.com/hbulou/Games/wiki/Stellaris-:-Galatic-Paragons)               | enrichit directement la gestion quotidienne de la civilisation. | 2023-05-09 | mechanical pack 2    | ok |
