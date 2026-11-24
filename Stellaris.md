@@ -11,7 +11,7 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | [Overlord](https://github.com/hbulou/Games/wiki/Stellaris-:-OverLord)       | Vassalisation | 2022-05-12 | expansion pack  6    | ok |
 | [The Machine Age](https://github.com/hbulou/Games/wiki/Stellaris-:-The-Machine-Age)  | Cybernétique | 2024-05-07 | expansion pack  8    |  |
 | [BioGenesis](https://github.com/hbulou/Games/wiki/Stellaris-:-BioGenesis) | Manip. Génétique| 2025-05-05 | expansion pack  9    |  |
-| Shadows of the Shroud           |  | 2025-09-22 | expansion pack 10    |  |
+| [Shadows of the Shroud](https://github.com/hbulou/Games/wiki/Stellaris-:-Shadows-of-the-Shroud) | Pouvoirs Psioniques  | 2025-09-22 | expansion pack 10    |  |
 | Nomads                          |  | 2026-06-15 | expansion pack 11    |  |
 | Willpower                       |  | 2026-11-23 | expansion pack 12    |  |
 |---------------------------------|-|------------|----------------------|--|
