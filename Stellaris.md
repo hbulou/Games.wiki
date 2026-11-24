@@ -6,7 +6,7 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 |----------------------------------|------------|----------------------|---|----|
 | [Apocalypse](https://github.com/hbulou/Games/wiki/Stellaris-:-Apocalypse) |  Guerre  | 2018-02-22 | expansion pack  2    | ok |
 | [MegaCorp](https://github.com/hbulou/Games/wiki/Stellaris-:-MegaCorp)  | Economie | 2018-12-06 | expansion pack  3    | ok |
-| Federations                     | | 2020-03-17 | expansion pack  4    | ok |
+| [Federations](https://github.com/hbulou/Games/wiki/Stellaris-:-Federation)  | Diplomatie | 2020-03-17 | expansion pack  4    | ok |
 | Nemesis                         |  | 2021-04-15 | expansion pack  5    | ok |
 | Overlord                        |  | 2022-05-12 | expansion pack  6    | ok |
 | The Machine Age                  | | 2024-05-07 | expansion pack  8    |  |
