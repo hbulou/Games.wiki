@@ -29,8 +29,8 @@ Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwiki
 | Infernals                       |  | 2025-11-25 | species pack 6       |  |
 |---------------------------------|-|------------|----------------------|--|
 | [Leviathans](https://github.com/hbulou/Games/wiki/Stellaris-:-Leviathans)                      | ajout de nouveaux défis militaires à surmonter. | 2016-10-20 | mechanical pack 1    | ok |
-| [Galactic Paragons](https://github.com/hbulou/Games/wiki/Stellaris-:-Galatic-Paragons)               | enrichit directement la gestion quotidienne de la civilisation. | 2023-05-09 | mechanical pack 2    |  |
-| [Cosmic Storms](https://github.com/hbulou/Games/wiki/Stellaris-:-Cosmic-Storms)                   | phénomènes météorologiques spatiaux, aux tempêtes cosmiques et à leurs conséquences économiques, scientifiques et militaires. | 2024-09-10 | mechanical pack 3    |  |
+| [Galactic Paragons](https://github.com/hbulou/Games/wiki/Stellaris-:-Galatic-Paragons)               | enrichit directement la gestion quotidienne de la civilisation. | 2023-05-09 | mechanical pack 2    | ok |
+| [Cosmic Storms](https://github.com/hbulou/Games/wiki/Stellaris-:-Cosmic-Storms)                   | phénomènes météorologiques spatiaux, aux tempêtes cosmiques et à leurs conséquences économiques, scientifiques et militaires. | 2024-09-10 | mechanical pack 3    | ok |
 |---------------------------------|-|------------|----------------------|--|
 
 
