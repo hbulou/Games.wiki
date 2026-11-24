@@ -2,35 +2,35 @@
 
 Créé le vendredi 17 avril 2026 from [Victoria 3 Wiki](https://vic3.paradoxwikis.com/Victoria_3_Wiki?_gl=1*1g5vu4x*_gcl_au*NTE5NDY5NzA4LjE3NzM3NzM0NzI.*_ga*Mzk2NjYwMzIyLjE3NzM3NzM0Njc.*_ga_140E4HWMGE*czE3NzY0MDgxMjYkbzIkZzEkdDE3NzY0MDgxMzEkajU1JGwwJGgw)
 
-| Stellaris                        | 2016-05-09 |                      | ok |
-|----------------------------------|------------|----------------------|----|
-| [Apocalypse](https://github.com/hbulou/Games/wiki/Stellaris-:-Apocalypse)                       | 2018-02-22 | expansion pack  2    | ok |
-| MegaCorp                         | 2018-12-06 | expansion pack  3    | ok |
-| Federations                      | 2020-03-17 | expansion pack  4    | ok |
-| Nemesis                          | 2021-04-15 | expansion pack  5    | ok |
-| Overlord                         | 2022-05-12 | expansion pack  6    | ok |
-| The Machine Age                  | 2024-05-07 | expansion pack  8    |  |
-| BioGenesis                       | 2025-05-05 | expansion pack  9    |  |
-| Shadows of the Shroud            | 2025-09-22 | expansion pack 10    |  |
-| Nomads                           | 2026-06-15 | expansion pack 11    |  |
-| Willpower                        | 2026-11-23 | expansion pack 12    |  |
-|----------------------------------|------------|----------------------|--|
-| Distant Stars                    | 2018-05-22 | narrative pack 1     | ok |
-| Ancient Relics                   | 2019-06-04 | narrative pack 2     | ok |
-| First Contact                    | 2023-03-14 | narrative pack 3     | ok |
-| Astral Planes                    | 2023-11-16 | narrative pack 4     |  |
-| Grand Archive                    | 2024-10-29 | narrative pack 5     |  |
-|----------------------------------|------------|----------------------|--|
-| Plantoids                        | 2016-08-04 | species pack 1       | ok |
-| Lithoids                         | 2019-10-04 | species pack 2       | ok |
-| Necroids                         | 2020-10-29 | species pack 3       | ok |
-| Aquatics                         | 2021-11-22 | species pack 4       | ok |
-| Toxoids                          | 2022-09-20 | species pack 5       | ok |
-| Infernals                        | 2025-11-25 | species pack 6       |  |
-|----------------------------------|------------|----------------------|--|
-| Leviathans                       | 2016-10-20 | mechanical pack 1    | ok |
-| Galactic Paragons                | 2023-05-09 | mechanical pack 2    |  |
-| Cosmic Storms                    | 2024-09-10 | mechanical pack 3    |  |
-|----------------------------------|------------|----------------------|--|
+| Stellaris                        | 2016-05-09 |                      |   | ok |
+|----------------------------------|------------|----------------------|---|----|
+| [Apocalypse](https://github.com/hbulou/Games/wiki/Stellaris-:-Apocalypse) |  Guerre  | 2018-02-22 | expansion pack  2    | ok |
+| [MegaCorp](https://github.com/hbulou/Games/wiki/Stellaris-:-MegaCorp)  | Economie | 2018-12-06 | expansion pack  3    | ok |
+| Federations                     | | 2020-03-17 | expansion pack  4    | ok |
+| Nemesis                         |  | 2021-04-15 | expansion pack  5    | ok |
+| Overlord                        |  | 2022-05-12 | expansion pack  6    | ok |
+| The Machine Age                  | | 2024-05-07 | expansion pack  8    |  |
+| BioGenesis                      |  | 2025-05-05 | expansion pack  9    |  |
+| Shadows of the Shroud           |  | 2025-09-22 | expansion pack 10    |  |
+| Nomads                          |  | 2026-06-15 | expansion pack 11    |  |
+| Willpower                       |  | 2026-11-23 | expansion pack 12    |  |
+|---------------------------------|-|------------|----------------------|--|
+| Distant Stars                  |  | 2018-05-22 | narrative pack 1     | ok |
+| Ancient Relics                  |  | 2019-06-04 | narrative pack 2     | ok |
+| First Contact                   |  | 2023-03-14 | narrative pack 3     | ok |
+| Astral Planes                   |  | 2023-11-16 | narrative pack 4     |  |
+| Grand Archive                   |  | 2024-10-29 | narrative pack 5     |  |
+|---------------------------------|-|------------|----------------------|--|
+| Plantoids                        | | 2016-08-04 | species pack 1       | ok |
+| Lithoids                         | | 2019-10-04 | species pack 2       | ok |
+| Necroids                         | | 2020-10-29 | species pack 3       | ok |
+| Aquatics                        |  | 2021-11-22 | species pack 4       | ok |
+| Toxoids                         |  | 2022-09-20 | species pack 5       | ok |
+| Infernals                       |  | 2025-11-25 | species pack 6       |  |
+|---------------------------------|-|------------|----------------------|--|
+| Leviathans                      |  | 2016-10-20 | mechanical pack 1    | ok |
+| Galactic Paragons               |  | 2023-05-09 | mechanical pack 2    |  |
+| Cosmic Storms                   |  | 2024-09-10 | mechanical pack 3    |  |
+|---------------------------------|-|------------|----------------------|--|
 
 
